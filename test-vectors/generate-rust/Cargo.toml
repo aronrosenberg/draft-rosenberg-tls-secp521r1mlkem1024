@@ -1,0 +1,17 @@
+[package]
+name = "generate-rust"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.89"
+description = "SecP521r1MLKEM1024 test vector generator using the RustCrypto crates"
+publish = false
+
+[dependencies]
+hex = { version = "0.4.3", features = ["serde"] }
+hkdf = "0.13.0"
+ml-kem = { version = "0.3.8", features = ["hazmat"] }
+p521 = { version = "0.14.1", default-features = false, features = ["arithmetic", "ecdh"] }
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1.0.157"
+sha2 = "0.11.3"
+shake = "0.1.0"
